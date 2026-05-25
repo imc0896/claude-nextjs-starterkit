@@ -1,11 +1,7 @@
-interface UserProfileProps {
-
-}
-
 /** UserProfile 컴포넌트 */
-export function UserProfile({ }: UserProfileProps) {
+export function UserProfile() {
   return (
-    <div className="">
+    <div>
       UserProfile
     </div>
   );
